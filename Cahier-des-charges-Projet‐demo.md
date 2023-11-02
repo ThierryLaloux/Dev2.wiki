@@ -1,58 +1,57 @@
 # Contexte de la problématique :
 ## Clients
-Géraldine Durant est développeuse web full stack travaillant en freelance depuis 10 ans. Elle travaille notamment avec des PME et des TPME.
-Elle fait du développement à la demande dans différentes technologies, de la mise en production et de la maintenance pour ses clients.
+Géraldine Durant est une développeuse web full stack travaillant en freelance depuis 10 ans. Elle collabore principalement avec des PME et des TPE, proposant des services de développement sur mesure dans diverses technologies, ainsi que la mise en production et la maintenance pour ses clients.
 ## Besoin
-Aujourd'hui, elle prend beaucoup de temps à gérer la partie maintenance vu que chaque site est stocké sur un hébergeur différents et elle doit aller sur chacun des hébergeurs pour vérifier le fonctionnement du site. Donc, elle aimerait un site qui automatiserait cela afin d'avoir plus de temps pour la partie développement pour pouvoir obtenir des nouveaux clients potentiels.
+Actuellement, Geraldine consacre beaucoup de temps à la gestion de la maintenance, car chaque site est hébergé sur une plateforme différente, ce qui l'oblige à vérifier le bon fonctionnement de chaque site sur chaque hébergeur. Elle souhaite donc disposer d'un outil automatisé qui lui permettrait de libérer du temps pour se concentrer sur le développement et attirer de nouveaux clients potentiels.
 
 # Partie prenantes au projet :
 ## Clients
 M. Durant
 ## Prestataire
-Thierry Laloux, étudiant d'EPHEC-TI en Bloc 2.
+Thierry Laloux, étudiant en Bloc 2 à l'EPHEC-TI.
 
 # Objectif du projet :
-Développer un outil permettant de lui soulager cette tache de la maintenance. Cet outil permet de centraliser la surveillance des différents sites où la maintenance est faites vu que M. Durant n'a actuellement pas le temps de le programmer. Au départ, elle demande un soutien pour le développement de l'outil mais dès que le produit serait développée, elle le prendrais en charge pour la maintenance, le débuggage et d'autres choses.
+Développer un outil qui soulagera Geraldine de la tâche de maintenance en centralisant la surveillance des différents sites. Au départ, elle demande un soutien pour le développement de l'outil mais une fois le produit développé, elle en assurera la maintenance, le débogage et d'autres tâches.
 
 # Profil utilisateur : 
-M. Durant qui sera le seul utilisateur de cet outil.
+M. Durant sera le seul utilisateur de cet outil.
 
 # Fonctionnalités :
 ## Tableau de bord
-Créer un tableau qui va afficher une liste de tous les sites et avoir un indicateur de leur état afin de vérifier si le site fonctionne.
+Création d'un tableau affichant une liste de tous les sites avec un indicateur de leur état pour vérifier leur fonctionnement.
 ### Priorité : Haute
 
 ## Notifications
-Mise en place d'un système de notification sur son poste de travail principal pour avoir un temps de réaction plus court.
+Mise en place d'un système de notification sur son poste de travail principal pour réagir rapidement en cas de problème.
 ### Priorité : Basse
 
 ## Site web HTTP pour les tests
-Création d'un site web HTTP qui vérifierait le code et d'autres paramètres du site avec des tests en cas de problème.
+Création d'un site web HTTP qui vérifiera le code et d'autres paramètres du site en cas de problème.
 ### Priorité : Haute
 
-## Test des différents site
-Réaliser une fonction qui va faire des tests sur les différents sites et qui sera utilisée sur le site HTTP.
+## Tests des différents site
+Développement d'une fonction permettant de tester les différents sites, utilisée sur le site HTTP.
 ### Priorité : Haute
 
 # Demandes fonctionnelles :
-- Pouvoir disposer d'indices en cas de problèmes
-- Un temps de réaction court
+- Accès à des indicateurs en cas de problèmes
+- Temps de réaction rapide
 - Un écran dédié pour le tableau de bord et une interface de commande
-- Un espace pour appliquer les tests sur les différents sites 
+- Un espace pour exécuter des tests sur les différents sites 
 
 # Contraintes :
-- Pouvoir investiguer un site en particulier et de le faire uniquement en ligne de commande car c'est son interface de travail principal.
-- Le produit doit être développé avec Python car c'est son outil de travail principal.
+- Possibilité d'inspecter un site en particulier via une interface en ligne de commande car c'est l'interface de travail principal de M. Durant.
+- Le produit doit être développé en Python, qui est son outil de travail principal.
 
 # Gestion du projet :
 ## Modèle de développement
-Une approche Scrum avec des réunions toutes les 2 semaines pour une durée de 2 mois
+Une approche Scrum avec des réunions toutes les 2 semaines sur une période de 2 mois.
 ## Budget
-J'ai discuté avec M. Durant concernant le projet, et on a convenu un travail de 35h de développement pour 85€/h HTVA soit 2975 euros. Ce budget pouvant être modifié selon l'avancée du projet.
+Après discussion avec M. Durant, un budget de 35h de développement à 85€/h HTVA a été convenu, soit un total de 2975 euros. Ce budget peut être ajusté en fonction de l'avancement du projet.
 ## Plan du projet
-1) Tout d'abord on va développer le MVP.
-2) On va mettre en place la Dashboard afin de centraliser les différents sites et les états suivis sur le site.
-3) On va créer le site HTTP qui fera les différents tests en cas de problèmes sur le site web.
-4) Enfin, on fera le développement des tests sur les différents sites afin qu'il soit exécuté sur le site HTTP créer juste avant.
+1) Développement du MVP.
+2) Mise en place de la Dashboard pour centraliser les différents sites et leur état suivis sur le site.
+3) Création du site HTTP effectuant les tests en cas de problèmes sur le site web.
+4) Développement des tests sur les différents sites pour leur exécution sur le site HTTP créer précédemment.
 ## MVP
-Pour la première itération, on va d'abord développer une fonctionnalité pour suivre les différents types d'état sur un site (dysfonctionnement, joignable, fonctionnel). Ce statut est consultable par M. Durant qui peut voir si le site fonctionne parfaitement ou non et le réparer s'il y a un problème.
+Pour la première itération, développement d'une fonctionnalité permettant de suivre les différents état d'un site (dysfonctionnement, joignable, fonctionnel). Ce statut est consultable par M. Durant qui peut ainsi vérifier si le site fonctionne correctement et le réparer en cas de problème.
