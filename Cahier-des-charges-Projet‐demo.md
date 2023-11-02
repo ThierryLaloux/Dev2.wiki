@@ -51,8 +51,8 @@ Une approche Scrum avec des réunions toutes les 2 semaines pour une durée de 2
 J'ai discuté avec M. Durant concernant le projet, et on a convenu un travail de 35h de développement pour 85€/h HTVA soit 2975 euros. Ce budget pouvant être modifié selon l'avancée du projet.
 ## Plan du projet
 1) Tout d'abord on va développer le MVP.
-2) on va mettre en place la Dashboard afin de centraliser les différents sites et les états suivis sur le site.
-3) on va créer le site HTTP qui fera les différents tests en cas de problèmes sur le site web.
+2) On va mettre en place la Dashboard afin de centraliser les différents sites et les états suivis sur le site.
+3) On va créer le site HTTP qui fera les différents tests en cas de problèmes sur le site web.
 4) Enfin, on fera le développement des tests sur les différents sites afin qu'il soit exécuté sur le site HTTP créer juste avant.
 ## MVP
 Pour la première itération, on va d'abord développer une fonctionnalité pour suivre les différents types d'état sur un site (dysfonctionnement, joignable, fonctionnel). Ce statut est consultable par M. Durant qui peut voir si le site fonctionne parfaitement ou non et le réparer s'il y a un problème.
