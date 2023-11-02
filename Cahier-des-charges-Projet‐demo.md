@@ -30,7 +30,11 @@ Mise en place d'un système de notification sur son poste de travail principal p
 Création d'un site web HTTP qui vérifierais le code et d'autres paramètre du site avec des tests en cas de problème.
 ### Priorité : Haute
 
-# Demande fonctionnelles :
+## Test des différents site
+Réaliser une fonctions qui va faire des tests sur les différents site et qui sera utilisé sur le site HTTP.
+### Priorité : Haute
+
+# Demandes fonctionnelles :
 - Pouvoir disposer d'indices en cas de problèmes
 - Un temps de réaction court
 - Un écran dédié pour le tableau de bord et une interface de commande
@@ -43,9 +47,12 @@ Création d'un site web HTTP qui vérifierais le code et d'autres paramètre du 
 # Gestion du projet :
 ## Modèle de développement
 Une approche Scrum avec des réunions tous les 2 semaines pour une durée de 2 mois
+## Budget
+J'ai discuté avec M. Durant concernant le projet, et on a convenu un travail de 35h de développement pour 85€/h HTVA soit 2975 euros. Ce budget pouvant être modifié selon l'avancé du projet.
 ## Plan du projet
-Tout d'abord on va développer le MVP qui est un suiveur d'états du site web.
-Ensuite on va développer la Dashboard afin de centraliser les différents sites et les états suivis sur le site
-Troisièmement, on va développer le site HTTP qui fera les différents tests en cas de problèmes sur le site web.
+1) Tout d'abord on va développer le MVP.
+2) on va mettre en place la Dashboard afin de centraliser les différents sites et les états suivis sur le site.
+3) on va créer le site HTTP qui fera les différents tests en cas de problèmes sur le site web.
+4) Enfin, on fera le développement des tests sur les différents site afin qu'il soit exécuter sur le site HTTP créer juste avant.
 ## MVP
 Pour la première itération, on va d'abord développer une fonctionnalité pour suivre les différents type d'état sur un site (disfonctionnement, joignable, fonctionnel). Ce statut est consultable par M. Durant qui peut voir si le site fonctionne parfaitement ou non et le réparer si il y a un problème.
