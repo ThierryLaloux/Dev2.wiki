@@ -6,7 +6,7 @@ Actuellement, Geraldine consacre beaucoup de temps à la gestion de la maintenan
 
 # Partie prenantes au projet :
 ## Clients
-M. Durant
+Geraldine Durant
 ## Prestataire
 Thierry Laloux, étudiant en Bloc 2 à l'EPHEC-TI.
 
@@ -14,7 +14,7 @@ Thierry Laloux, étudiant en Bloc 2 à l'EPHEC-TI.
 Développer un outil qui soulagera Geraldine de la tâche de maintenance en centralisant la surveillance des différents sites. Au départ, elle demande un soutien pour le développement de l'outil mais une fois le produit développé, elle en assurera la maintenance, le débogage et d'autres tâches.
 
 # Profil utilisateur : 
-M. Durant sera le seul utilisateur de cet outil.
+Geraldine Durant sera le seul utilisateur de cet outil.
 
 # Fonctionnalités :
 ## Tableau de bord
