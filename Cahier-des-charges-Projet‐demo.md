@@ -40,14 +40,14 @@ Développement d'une fonction permettant de tester les différents sites, utilis
 - Un espace pour exécuter des tests sur les différents sites 
 
 # Contraintes :
-- Possibilité d'inspecter un site en particulier via une interface en ligne de commande car c'est l'interface de travail principal de M. Durant.
+- Possibilité d'inspecter un site en particulier via une interface en ligne de commande car c'est l'interface de travail principal de Geraldine Durant.
 - Le produit doit être développé en Python, qui est son outil de travail principal.
 
 # Gestion du projet :
 ## Modèle de développement
 Une approche Scrum avec des réunions toutes les 2 semaines sur une période de 2 mois.
 ## Budget
-Après discussion avec M. Durant, un budget de 35h de développement à 85€/h HTVA a été convenu, soit un total de 2975 euros. Ce budget peut être ajusté en fonction de l'avancement du projet.
+Après discussion avec Geraldine Durant, un budget de 35h de développement à 85€/h HTVA a été convenu, soit un total de 2975 euros. Ce budget peut être ajusté en fonction de l'avancement du projet.
 ## Plan du projet
 1) Développement du MVP.
 2) Mise en place de la Dashboard pour centraliser les différents sites et leur état suivis sur le site.
