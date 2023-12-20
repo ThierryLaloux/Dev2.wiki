@@ -3,6 +3,7 @@
 https://github.com/ThierryLaloux/Dev2/blob/main/tp9_Fraction.py
 - code de test unitaire de Fractions :
 
+https://github.com/ThierryLaloux/Dev2/blob/main/tp9_test_Fraction.py
 - tableur excel des test unitaire : 
 
 
