@@ -6,7 +6,9 @@ https://github.com/ThierryLaloux/Dev2/blob/main/tp9_Fraction.py
 https://github.com/ThierryLaloux/Dev2/blob/main/tp9_test_Fraction.py
 - tableur excel des test unitaire : 
 
+PS : Erreur dans la ligne 17-18, normalement c'est "0/1"
 
+https://github.com/ThierryLaloux/Dev2/blob/main/tableau_valeurs_tests_fraction.xlsx
 - Commentaire sur le code-coverage : 
 
 Le test du code-coverage à détecter un taux de ligne couverte de 96% pour tp9_test_Fraction.py et un taux de 78% pour tp9_Fraction.py .
