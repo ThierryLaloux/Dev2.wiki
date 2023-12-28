@@ -7,13 +7,7 @@ https://github.com/ThierryLaloux/Dev2/blob/main/tp9_test_Fraction.py
 - tableur excel des test unitaire : 
 
 [tableau_valeurs_tests_fraction.xlsx](https://github.com/ThierryLaloux/Dev2/files/13786642/tableau_valeurs_tests_fraction.xlsx)
-- Commentaire sur le code-coverage : 
+- Vidéo commenté sur le code-coverage et les tests unitaire : 
 
-Le test du code-coverage à détecter un taux de ligne couverte de 96% pour tp9_test_Fraction.py et un taux de 78% pour tp9_Fraction.py .
-
-Le pourcentage représente la proportion de lignes de code qui sont couverts par les tests unitaire.
-
-Dans le cas de tp9_Fraction.py, c'est principalement les return qui ne sont pas couvert par les tests unitaires.
-
-Et pour tp9_test_Fraction.py, le assertEqual dans le cas où proper_fraction de text_as_mixed_fraction est zero
+https://ephec.sharepoint.com/:v:/s/dev2/EXvtd0FBg2NItgMeWMxTxUQBhmO8UuhOnCXksLlkejPjYw?email=v.vandenschrieck%40ephec.be&e=m5mjbO
 
