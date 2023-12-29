@@ -1,6 +1,6 @@
 - Diagramme UML du TP6B:
 
-https://github.com/ThierryLaloux/Dev2/blob/main/diagramme%20UML%20ex%201.1%20et%201.2%20corrig%C3%A9.png , https://github.com/ThierryLaloux/Dev2/blob/main/diagramme%20UML%20ex%201.3%20corrig%C3%A9.png
+https://github.com/ThierryLaloux/Dev2/blob/main/TP6B/diagramme%20UML%20ex%201.1%20et%201.2%20version%20finale.png , https://github.com/ThierryLaloux/Dev2/blob/main/TP6B/diagramme%20UML%20ex%201.3%20version%20finale.png
 - Vidéo d'explication des diagramme UML:
 
 https://ephec.sharepoint.com/:v:/s/dev2/EZrqDhWbMupInyDlwwBDEzwBG50Fz_XF5yt3RtiTlNCn6A?email=v.vandenschrieck%40ephec.be&e=skhTqQ
