@@ -9,6 +9,7 @@ https://ephec.sharepoint.com/:v:/s/dev2/EZrqDhWbMupInyDlwwBDEzwBG50Fz_XF5yt3RtiT
 
 https://ephec.sharepoint.com/:v:/s/dev2/EbX9HBj9DQNIvuFmD-BMyvIBIEZe-YW-6M2Q7C_Hv1rCGA?email=v.vandenschrieck%40ephec.be&e=Ww54lT
 
-- modification du code de l'ex 1.3:
+- code :
 
-https://github.com/ThierryLaloux/Dev2/blob/main/modification%20code%20ex%201.3%20du%20TP6B.png
+
+
